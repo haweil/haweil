@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-haweil1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF2D20?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.haweil.com/"><img src="https://img.shields.io/badge/Portfolio-FF2D20?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mohamed-kamal-haweil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mohamed.haweil10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://twitter.com/haweil_74"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -13,7 +13,7 @@
   <a href="#-about-me"><b>About</b></a> &nbsp;•&nbsp;
   <a href="#-experience"><b>Experience</b></a> &nbsp;•&nbsp;
   <a href="#-projects"><b>Projects</b></a> &nbsp;•&nbsp;
-  <a href="https://portfolio-haweil1.vercel.app/"><b>Portfolio</b></a> &nbsp;•&nbsp;
+  <a href="https://www.haweil.com/"><b>Portfolio</b></a> &nbsp;•&nbsp;
   <a href="#-tech-stack"><b>Tech Stack</b></a> &nbsp;•&nbsp;
   <a href="#-achievements"><b>Achievements</b></a> &nbsp;•&nbsp;
   <a href="#-github-activity"><b>Activity</b></a>
@@ -58,7 +58,7 @@ Back-End Developer specializing in **PHP/Laravel**, **RESTful APIs**, scalable b
 My production work across consulting, ERP, healthcare, booking, and sports platforms lives in my portfolio, with the details behind each project.
 
 <p align="center">
-  <a href="https://portfolio-haweil1.vercel.app/#work"><img src="https://img.shields.io/badge/View%20my%20projects-FF2D20?style=for-the-badge&logo=vercel&logoColor=white" alt="View my projects" /></a>
+  <a href="https://www.haweil.com/#work"><img src="https://img.shields.io/badge/View%20my%20projects-FF2D20?style=for-the-badge&logo=vercel&logoColor=white" alt="View my projects" /></a>
 </p>
 
 ## 🛠 Tech Stack
