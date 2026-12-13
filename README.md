@@ -13,7 +13,6 @@
   <a href="#-about"><b>About</b></a> &nbsp;·&nbsp;
   <a href="#-how-i-build"><b>How I build</b></a> &nbsp;·&nbsp;
   <a href="#-experience"><b>Experience</b></a> &nbsp;·&nbsp;
-  <a href="#-featured-work"><b>Work</b></a> &nbsp;·&nbsp;
   <a href="#-tech-stack"><b>Stack</b></a> &nbsp;·&nbsp;
   <a href="#-achievements"><b>Achievements</b></a> &nbsp;·&nbsp;
   <a href="#-github-activity"><b>Activity</b></a>
@@ -78,29 +77,6 @@ off_duty:  ⚽ footballer
 `Oct 2024 – Dec 2025` · Mansoura University
 
 - Mentored members on Laravel, database design and clean code, and ran code reviews
-
----
-
-## 🚀 Featured work
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://www.haweil.com/#work"><img src="assets/project-valerian.svg" width="100%" alt="Valerian-SPA — Saudi spa booking and commerce backend. 12,000+ clients, 25,000+ orders, 3 payment gateways." /></a></td>
-    <td width="50%"><a href="https://www.haweil.com/#work"><img src="assets/project-tahrr.svg" width="100%" alt="Tahrr — mental-health telehealth with chat, voice and video. 4,000+ users, 500+ sessions, 2 live apps." /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://athar-riyada.com/"><img src="assets/project-athar-riyada.svg" width="100%" alt="Athar-Riyada — strategic-planning platform for nonprofits. 7,000+ users, 13 business domains." /></a></td>
-    <td width="50%"><a href="https://ibaaq.com/"><img src="assets/project-ibaaq.svg" width="100%" alt="Ibaaq — multi-tenant nonprofit ERP and website builder. 13 ERP modules, 5 role dashboards." /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://www.haweil.com/#work"><img src="assets/project-athar-os.svg" width="100%" alt="Athar OS — AI-powered strategic planning, 600+ plan screens." /></a></td>
-    <td width="50%"><a href="https://www.haweil.com/#work"><img src="assets/project-sporta.svg" width="100%" alt="Sporta — football academy management for the UAE market." /></a></td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://www.haweil.com/#work"><img src="https://img.shields.io/badge/See%20the%20full%20case%20studies-haweil.com-FF2D20?style=for-the-badge" alt="See the full case studies on haweil.com" /></a>
-</p>
 
 ---
 
