@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Career timeline">
+<defs><linearGradient id="tg" x1="110" y1="0" x2="1090" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#60A5FA"/><stop offset=".5" stop-color="#FF2D20"/><stop offset="1" stop-color="#A3E635"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern></defs>
+<rect width="1200" height="260" rx="20" fill="#0B0D12"/>
+<rect width="1200" height="260" rx="20" fill="url(#grid)"/>
+<line x1="110" y1="130" x2="110" y2="130" stroke="url(#tg)" stroke-width="3" stroke-linecap="round"><animate attributeName="x2" values="110;1090" dur="2.4s" fill="freeze"/></line><line x1="110" y1="130" x2="1090" y2="130" stroke="#232733" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 6"/><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;1" dur="0.75s" fill="freeze"/>
+  <line x1="110.0" y1="130" x2="110.0" y2="108" stroke="#60A5FA" stroke-opacity=".6"/>
+  <circle cx="110.0" cy="130" r="9" fill="#0B0D12" stroke="#60A5FA" stroke-width="2.5"/>
+  <circle cx="110.0" cy="130" r="4" fill="#60A5FA"/>
+  <text x="110.0" y="58" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#60A5FA">Sep 2021</text>
+  <text x="110.0" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F3EE">Started CS</text>
+  <text x="110.0" y="97" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA3B2">Mansoura University</text>
+</g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.558;1" dur="1.13s" fill="freeze"/>
+  <line x1="306.0" y1="130" x2="306.0" y2="152" stroke="#A78BFA" stroke-opacity=".6"/>
+  <circle cx="306.0" cy="130" r="9" fill="#0B0D12" stroke="#A78BFA" stroke-width="2.5"/>
+  <circle cx="306.0" cy="130" r="4" fill="#A78BFA"/>
+  <text x="306.0" y="180" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#A78BFA">Oct 2024</text>
+  <text x="306.0" y="200" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F3EE">Head of Back-End Circle</text>
+  <text x="306.0" y="219" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA3B2">Mega Team MU · mentoring</text>
+</g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.669;1" dur="1.51s" fill="freeze"/>
+  <line x1="502.0" y1="130" x2="502.0" y2="108" stroke="#FF2D20" stroke-opacity=".6"/>
+  <circle cx="502.0" cy="130" r="9" fill="#0B0D12" stroke="#FF2D20" stroke-width="2.5"/>
+  <circle cx="502.0" cy="130" r="4" fill="#FF2D20"/>
+  <text x="502.0" y="58" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#FF2D20">Mar 2025</text>
+  <text x="502.0" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F3EE">Back-End Developer</text>
+  <text x="502.0" y="97" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA3B2">BOD · remote, KSA</text>
+</g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.735;1" dur="1.89s" fill="freeze"/>
+  <line x1="698.0" y1="130" x2="698.0" y2="152" stroke="#FFB347" stroke-opacity=".6"/>
+  <circle cx="698.0" cy="130" r="9" fill="#0B0D12" stroke="#FFB347" stroke-width="2.5"/>
+  <circle cx="698.0" cy="130" r="4" fill="#FFB347"/>
+  <text x="698.0" y="180" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#FFB347">May 2025</text>
+  <text x="698.0" y="200" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F3EE">Freelance Back-End</text>
+  <text x="698.0" y="219" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA3B2">clients in KSA &amp; UAE</text>
+</g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.780;1" dur="2.27s" fill="freeze"/>
+  <line x1="894.0" y1="130" x2="894.0" y2="108" stroke="#2DD4BF" stroke-opacity=".6"/>
+  <circle cx="894.0" cy="130" r="9" fill="#0B0D12" stroke="#2DD4BF" stroke-width="2.5"/>
+  <circle cx="894.0" cy="130" r="4" fill="#2DD4BF"/>
+  <text x="894.0" y="58" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#2DD4BF">Jul 2025</text>
+  <text x="894.0" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F3EE">B.S. Computer Science</text>
+  <text x="894.0" y="97" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA3B2">Very Good · 80%</text>
+</g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.811;1" dur="2.65s" fill="freeze"/>
+  <line x1="1090.0" y1="130" x2="1090.0" y2="152" stroke="#A3E635" stroke-opacity=".6"/>
+  <circle cx="1090.0" cy="130" r="9" fill="#0B0D12" stroke="#A3E635" stroke-width="2.5"/>
+  <circle cx="1090.0" cy="130" r="4" fill="#A3E635"/>
+  <text x="1090.0" y="180" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#A3E635">Today</text>
+  <text x="1090.0" y="200" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F3EE">Open to work</text>
+  <text x="1090.0" y="219" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#9AA3B2">full-time &amp; freelance</text>
+</g><circle cx="1090" cy="130" r="9" fill="none" stroke="#A3E635"><animate attributeName="r" values="9;22" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>

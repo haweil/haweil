@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 300" width="580" height="300" role="img" aria-label="Athar-Riyada — Strategic-planning platform for nonprofits">
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".9"/><stop offset=".5" stop-color="#2DD4BF" stop-opacity=".1"/><stop offset="1" stop-color="#2DD4BF" stop-opacity=".6"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/></linearGradient>
+  <radialGradient id="gl"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".22"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect x="1" y="1" width="578" height="298" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="580" height="300" fill="#12151C"/>
+  <circle cx="520" cy="40" r="170" fill="url(#gl)"><animate attributeName="r" values="150;190;150" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="1" y="1" width="578" height="298" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<rect x="28" y="30" width="10" height="10" rx="3" fill="#2DD4BF"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></rect>
+<text x="46" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="1" fill="#2DD4BF">PRODUCTION · KSA · BOD</text>
+<text x="28" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#F4F3EE">Athar-Riyada</text>
+<text x="28" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9AA3B2">Strategic-planning platform for nonprofits</text>
+<line x1="28" y1="146" x2="552" y2="146" stroke="#232733"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.455;1" dur="1.10s" fill="freeze"/>
+    <text x="28" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#F4F3EE">7,000+</text>
+    <text x="28" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#9AA3B2">users</text></g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.538;1" dur="1.30s" fill="freeze"/>
+    <text x="206" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#F4F3EE">13</text>
+    <text x="206" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#9AA3B2">business domains</text></g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.600;1" dur="1.50s" fill="freeze"/>
+    <text x="384" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#F4F3EE">1,000+</text>
+    <text x="384" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#9AA3B2">organizations</text></g>
+<rect x="28" y="238" width="74" height="26" rx="13" fill="#2DD4BF" fill-opacity=".1" stroke="#2DD4BF" stroke-opacity=".45"/><text x="65" y="255" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#F4F3EE">Laravel</text><rect x="110" y="238" width="81" height="26" rx="13" fill="#2DD4BF" fill-opacity=".1" stroke="#2DD4BF" stroke-opacity=".45"/><text x="150" y="255" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#F4F3EE">Filament</text><rect x="199" y="238" width="59" height="26" rx="13" fill="#2DD4BF" fill-opacity=".1" stroke="#2DD4BF" stroke-opacity=".45"/><text x="228" y="255" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#F4F3EE">MySQL</text><rect x="266" y="238" width="89" height="26" rx="13" fill="#2DD4BF" fill-opacity=".1" stroke="#2DD4BF" stroke-opacity=".45"/><text x="310" y="255" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#F4F3EE">REST APIs</text>
+<text x="552" y="90" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="20" fill="#2DD4BF">↗</text>
+</svg>

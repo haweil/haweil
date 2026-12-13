@@ -1,55 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Mohamed Kamal Haweil, Back-End Developer">
-  <title>Mohamed Kamal Haweil — Back-End Developer</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#16213e"/>
-    </linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#ffb4ad"/><stop offset="1" stop-color="#ffffff"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff2d20"/><stop offset="1" stop-color="#4cc9f0"/>
-    </linearGradient>
-    <radialGradient id="glowA"><stop offset="0" stop-color="#ff2d20" stop-opacity=".38"/><stop offset="1" stop-color="#ff2d20" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowB"><stop offset="0" stop-color="#4cc9f0" stop-opacity=".3"/><stop offset="1" stop-color="#4cc9f0" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
-    </pattern>
-    <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
-  </defs>
-  <style>
-    text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;text-anchor:middle}
-    .code{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:20px;fill:#8fa3c7;opacity:0;text-anchor:start;animation:drift 12s linear infinite}
-    .name{font-size:68px;font-weight:700;fill:url(#name);animation:rise 1s ease-out both}
-    .title{font-size:30px;font-weight:600;fill:#ff8a80;animation:rise 1s .25s ease-out both}
-    .role{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:25px;fill:#4cc9f0;opacity:0;animation:role 16s infinite}
-    .r2{animation-delay:4s}.r3{animation-delay:8s}.r4{animation-delay:12s}
-    .a{animation:floatA 11s ease-in-out infinite}.b{animation:floatB 13s ease-in-out infinite}
-    .line{animation:sweep 5s ease-in-out infinite;transform-origin:600px 210px}
-    .c2{animation-delay:2s}.c3{animation-delay:4s}.c4{animation-delay:6s}.c5{animation-delay:8s}.c6{animation-delay:10s}
-    @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-    @keyframes role{0%{opacity:0;transform:translateY(10px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
-    @keyframes drift{0%{opacity:0;transform:translateY(24px)}15%,75%{opacity:.45}100%{opacity:0;transform:translateY(-44px)}}
-    @keyframes floatA{50%{transform:translate(90px,34px)}}
-    @keyframes floatB{50%{transform:translate(-90px,-30px)}}
-    @keyframes sweep{50%{transform:scaleX(1.7)}}
-    @media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.name,.title{opacity:1}.code{opacity:.35}}
-  </style>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="340" fill="url(#bg)"/>
-    <rect width="1200" height="340" fill="url(#grid)"/>
-    <circle class="a" cx="210" cy="90" r="240" fill="url(#glowA)"/>
-    <circle class="b" cx="1000" cy="260" r="260" fill="url(#glowB)"/>
-    <text class="code" x="40" y="46">Route::apiResource()</text>
-    <text class="code c2" x="900" y="46">php artisan queue:work</text>
-    <text class="code c3" x="62" y="292">$this-&gt;authorize()</text>
-    <text class="code c4" x="930" y="296">Cache::remember()</text>
-    <text class="name" x="600" y="128">Mohamed Kamal Haweil</text>
-    <text class="title" x="600" y="178">Back-End Developer</text>
-    <rect class="line" x="540" y="204" width="120" height="4" rx="2" fill="url(#bar)"/>
-    <text class="role r1" x="600" y="258">&lt;PHP · Laravel · REST APIs /&gt;</text>
-    <text class="role r2" x="600" y="258">&lt;Scalable backend systems /&gt;</text>
-    <text class="role r3" x="600" y="258">&lt;Third-party integrations /&gt;</text>
-    <text class="role r4" x="600" y="258">&lt;Clean, maintainable architecture /&gt;</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Mohamed Kamal Haweil — Back-End Engineer">
+<title>Mohamed Kamal Haweil — Back-End Engineer</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0C11"/><stop offset=".6" stop-color="#11141C"/><stop offset="1" stop-color="#1A1210"/></linearGradient>
+  <radialGradient id="gr"><stop offset="0" stop-color="#FF2D20" stop-opacity=".32"/><stop offset="1" stop-color="#FF2D20" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ga"><stop offset="0" stop-color="#FFB347" stop-opacity=".18"/><stop offset="1" stop-color="#FFB347" stop-opacity="0"/></radialGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F4F3EE"/><stop offset=".42" stop-color="#F4F3EE"/><stop offset=".5" stop-color="#FFC9C4"/><stop offset=".58" stop-color="#F4F3EE"/><stop offset="1" stop-color="#F4F3EE"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF2D20"/><stop offset="1" stop-color="#FFB347"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="420" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <circle cx="220" cy="120" r="300" fill="url(#gr)"><animate attributeName="cx" values="200;320;200" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="980" cy="360" r="260" fill="url(#ga)"><animate attributeName="cx" values="1000;880;1000" dur="16s" repeatCount="indefinite"/></circle>
+
+  <g><animate attributeName="opacity" values="0;1" dur="0.7s" fill="freeze"/>
+    <text x="74" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" letter-spacing="3" fill="#FF2D20">HI, I'M</text>
   </g>
+  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.182;1" dur="1.10s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin=".2s" dur=".9s" fill="freeze"/>
+    <text x="72" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="800" fill="url(#name)">Mohamed Kamal Haweil</text>
+  </g>
+  <rect x="74" y="186" width="0" height="4" rx="2" fill="url(#bar)"><animate attributeName="width" values="0;150" begin=".6s" dur=".9s" fill="freeze"/></rect>
+  <rect x="74" y="186" width="150" height="4" rx="2" fill="url(#bar)" opacity="0"/>
+  <g>
+    <clipPath id="rc0"><rect x="72" y="214" height="40" width="273">
+      <animate attributeName="width" values="0;273;273;273" keyTimes="0;0.090;0.250;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#rc0)" opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.235;0.250;1" dur="12.0s" repeatCount="indefinite"/>
+      <text x="76" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="26" fill="#FFB347">Back-End Engineer</text>
+    </g>
+  </g><g>
+    <clipPath id="rc1"><rect x="72" y="214" height="40" width="445">
+      <animate attributeName="width" values="0;0;445;445" keyTimes="0;0.250;0.340;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#rc1)" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.249;0.250;0.485;0.500;1" dur="12.0s" repeatCount="indefinite"/>
+      <text x="76" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="26" fill="#FFB347">Laravel · NestJS · REST APIs</text>
+    </g>
+  </g><g>
+    <clipPath id="rc2"><rect x="72" y="214" height="40" width="367">
+      <animate attributeName="width" values="0;0;367;367" keyTimes="0;0.500;0.590;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#rc2)" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.499;0.500;0.735;0.750;1" dur="12.0s" repeatCount="indefinite"/>
+      <text x="76" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="26" fill="#FFB347">Payments &amp; Integrations</text>
+    </g>
+  </g><g>
+    <clipPath id="rc3"><rect x="72" y="214" height="40" width="289">
+      <animate attributeName="width" values="0;0;289;289" keyTimes="0;0.750;0.840;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g clip-path="url(#rc3)" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.749;0.750;0.985;0.999;1" dur="12.0s" repeatCount="indefinite"/>
+      <text x="76" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="26" fill="#FFB347">SaaS for KSA &amp; UAE</text>
+    </g>
+  </g>
+  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.526;1" dur="1.90s" fill="freeze"/>
+    <text x="74" y="296" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" fill="#F4F3EE">I build the backends that keep products running.</text>
+    <text x="74" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9AA3B2">Mansoura, Egypt  ·  shipping SaaS for Saudi Arabia &amp; the UAE</text>
+  </g>
+  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.667;1" dur="2.10s" fill="freeze"/>
+    <rect x="74" y="348" width="250" height="34" rx="17" fill="#2DD4BF" fill-opacity=".12" stroke="#2DD4BF" stroke-opacity=".6"/>
+    <circle cx="94" cy="365" r="5" fill="#2DD4BF"><animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="108" y="370" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#2DD4BF">Open to work · full-time &amp; freelance</text>
+  </g>
+
+  <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.286;1" dur="1.40s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" repeatCount="indefinite"/>
+    <rect x="700" y="70" width="440" height="290" rx="14" fill="#12151C" stroke="#232733"/>
+    <rect x="700" y="70" width="440" height="38" rx="14" fill="#171B24"/>
+    <rect x="700" y="94" width="440" height="14" fill="#171B24"/>
+    <circle cx="722" cy="89" r="6" fill="#FF5F57"/><circle cx="742" cy="89" r="6" fill="#FEBC2E"/><circle cx="762" cy="89" r="6" fill="#28C840"/>
+    <text x="920.0" y="94" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9AA3B2">haweil@prod: ~</text>
+    <g opacity="1"><animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.040;0.060;.93;1" dur="14.0s" repeatCount="indefinite"/><text x="722" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#FF2D20">$</text><text x="738" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#9AA3B2">php artisan about --production</text></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.105;0.125;.93;1" dur="14.0s" repeatCount="indefinite"/><text x="722" y="171" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2DD4BF">✓</text><text x="742" y="171" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#F4F3EE">Valerian-SPA</text><text x="1118" y="171" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#FFB347">12k+ clients</text></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.170;0.190;.93;1" dur="14.0s" repeatCount="indefinite"/><text x="722" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2DD4BF">✓</text><text x="742" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#F4F3EE">Tahrr</text><text x="1118" y="196" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#FFB347">4k+ users</text></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.235;0.255;.93;1" dur="14.0s" repeatCount="indefinite"/><text x="722" y="221" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2DD4BF">✓</text><text x="742" y="221" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#F4F3EE">Athar-Riyada</text><text x="1118" y="221" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#FFB347">7k+ users</text></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.300;0.320;.93;1" dur="14.0s" repeatCount="indefinite"/><text x="722" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2DD4BF">✓</text><text x="742" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#F4F3EE">Ibaaq</text><text x="1118" y="246" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#FFB347">13 ERP modules</text></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.365;0.385;.93;1" dur="14.0s" repeatCount="indefinite"/><text x="722" y="271" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#2DD4BF">✓</text><text x="742" y="271" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#F4F3EE">Athar OS</text><text x="1118" y="271" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#FFB347">600+ plan screens</text></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.430;0.450;.93;1" dur="14.0s" repeatCount="indefinite"/><text x="722" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#FF2D20">$</text><text x="738" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#9AA3B2">status</text></g><g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.495;0.515;.93;1" dur="14.0s" repeatCount="indefinite"/><circle cx="728" cy="316" r="4" fill="#2DD4BF"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle><text x="742" y="321" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#2DD4BF">open to work</text><text x="1118" y="321" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9AA3B2">full-time · freelance</text></g>
+    <text x="722" y="346" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#FF2D20">$</text><rect x="738" y="333" width="9" height="16" fill="#F4F3EE"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></rect>
+  </g>
+</g>
 </svg>
